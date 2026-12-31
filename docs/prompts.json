@@ -1,0 +1,356 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-31",
+  "categories": [
+    {
+      "id": "youtube-funnel",
+      "accent": "amber",
+      "label": {
+        "es": "YouTube Faceless → Producto",
+        "en": "Faceless YouTube → Product Funnel"
+      },
+      "short": {
+        "es": "YouTube Funnel",
+        "en": "YouTube Funnel"
+      }
+    },
+    {
+      "id": "mcp-security",
+      "accent": "crimson",
+      "label": {
+        "es": "Seguridad MCP y Agentes IA",
+        "en": "MCP & AI Agent Security"
+      },
+      "short": {
+        "es": "Seguridad MCP",
+        "en": "MCP Security"
+      }
+    },
+    {
+      "id": "backend-n8n",
+      "accent": "emerald",
+      "label": {
+        "es": "Backend Zero-Loss y n8n",
+        "en": "Zero-Loss Backend & n8n"
+      },
+      "short": {
+        "es": "Backend & n8n",
+        "en": "Backend & n8n"
+      }
+    },
+    {
+      "id": "b2b-evals",
+      "accent": "steel",
+      "label": {
+        "es": "Outreach B2B y Evals",
+        "en": "B2B Pain-to-Demo & Evals"
+      },
+      "short": {
+        "es": "B2B & Evals",
+        "en": "B2B & Evals"
+      }
+    }
+  ],
+  "prompts": [
+    {
+      "id": "YT-01",
+      "category": "youtube-funnel",
+      "models": "Claude / GPT / Gemini",
+      "title": {
+        "es": "Arquitectura de Canal Faceless → Producto Digital",
+        "en": "Faceless Channel Architecture → Product Funnel"
+      },
+      "whenToUse": {
+        "es": "Antes de grabar el video #1: diseña pilares, formato repetible y puente al producto pago sin depender de AdSense.",
+        "en": "Before scripting video #1: map content pillars, repeatable production format, and bridge to a paid asset without waiting on AdSense."
+      },
+      "returns": {
+        "es": "Tabla de 3 pilares, escalera de monetización ($0 → $19 → $99) y plan de 10 videos con intención de compra.",
+        "en": "3-pillar content map, monetization ladder ($0 → $19 → $99), and 10 buyer-intent video briefs."
+      },
+      "gotcha": {
+        "es": "Rechaza temas virales genéricos que atraen curiosos pero 0 compradores; exige intención técnica o de negocio.",
+        "en": "Reject broad viral topics that bring passive views with zero purchase intent; enforce concrete technical or workflow pain."
+      },
+      "prompt": {
+        "es": "Actúa como estratega de medios digitales enfocado en conversión directa (no en vistas vacías).\n\nContexto:\n- Nicho técnico/práctico: [NICHO_ESPECIFICO]\n- Producto destino (precio y formato): [PRODUCTO_Y_PRECIO]\n- Recurso gratuito puente (lead magnet): [LEAD_MAGNET_GRATIS]\n- Idioma y audiencia objetivo: [AUDIENCIA_Y_PAIS]\n- Horas semanales disponibles para producir: [HORAS_SEMANALES]\n\nTarea:\n1. Define 3 pilares de contenido ordenados por intención de compra (Dolor urgente / Desglose de sistema real / Error costoso evitable). Descarta cualquier tema puramente de entretenimiento.\n2. Diseña un formato faceless repetible en [HORAS_SEMANALES]h/semana: estructura visual exacta (capturas, diagramas, terminal o B-roll), ritmo de cortes y regla de audio.\n3. Traza la escalera de puente en cada video: cómo mencionar [LEAD_MAGNET_GRATIS] en el segundo 45 y en el cierre sin sonar a vendedor.\n4. Genera una tabla con 10 títulos concretos de primeros videos incluyendo: Dolor atacado | Demostración en pantalla | Puente natural hacia [PRODUCTO_Y_PRECIO].\n\nRestricciones:\n- Cero adjetivos vacíos (prohibido: revolucionario, secreto, definitivo, hack mágico).\n- Cada video debe poder validarse con una prueba visible en pantalla.",
+        "en": "Act as a digital media strategist focused on direct product conversion rather than vanity AdSense views.\n\nContext:\n- Specific technical/practical niche: [SPECIFIC_NICHE]\n- Destination paid offer (price & format): [PAID_OFFER_AND_PRICE]\n- Free bridge asset (lead magnet): [FREE_BRIDGE_ASSET]\n- Target audience & market: [TARGET_AUDIENCE]\n- Weekly production hours available: [WEEKLY_HOURS]\n\nTask:\n1. Define 3 content pillars ranked by buyer intent (Urgent failure / Real system teardown / Expensive mistake prevented). Exclude pure entertainment topics.\n2. Specify a repeatable faceless production format achievable in [WEEKLY_HOURS]h/week: exact visual recipe (screen recordings, diagrams, terminal runs, or minimal B-roll), pacing rules, and audio chain.\n3. Map the in-video conversion bridge: how to mention [FREE_BRIDGE_ASSET] mid-proof and at the exit without sounding pushy.\n4. Output a 10-video launch table with columns: Video Concept | Pain Trigger | On-Screen Proof | Natural Bridge to [PAID_OFFER_AND_PRICE].\n\nConstraints:\n- Zero hype words (banned: game-changer, secret hack, ultimate, unlock the power).\n- Every video must show verifiable on-screen output."
+      }
+    },
+    {
+      "id": "YT-02",
+      "category": "youtube-funnel",
+      "models": "Claude / GPT / DeepSeek",
+      "title": {
+        "es": "Guion Short / Reel de Alta Retención en 4 Columnas",
+        "en": "4-Column High-Retention Short / Reel Script"
+      },
+      "whenToUse": {
+        "es": "Para producir Shorts/Reels de 35-50 segundos con beat visual cada 2.5 segundos, SFX exactos y cierre rápido sin despedida.",
+        "en": "To script 35-50 second Shorts/Reels with a visual pattern interrupt every 2.5s, exact SFX cues, and a tight exit with zero fluff outro."
+      },
+      "returns": {
+        "es": "Tabla Markdown de 4 columnas (Tiempo | Voz hablada | Visual en pantalla | SFX/Ritmo) lista para grabar.",
+        "en": "Production-ready 4-column Markdown table (Timestamp | Spoken Voice | On-Screen Visual | SFX/Pacing)."
+      },
+      "gotcha": {
+        "es": "Si los primeros 2.5 segundos incluyen saludo ('Hola gente'), descarta y reescribe empezando en medio del problema.",
+        "en": "If the first 2.5 seconds contain any greeting ('Hey guys'), discard and start directly inside the broken state."
+      },
+      "prompt": {
+        "es": "Escribe un guion de video vertical (35 a 45 segundos, máximo 115 palabras habladas) en formato tabla de 4 columnas: Tiempo | Locución exacta | Visual en pantalla | SFX y corte.\n\nInputs:\n- Problema técnico o error caro: [PROBLEMA_REAL]\n- Prueba concreta que mostramos en pantalla: [PRUEBA_EN_PANTALLA]\n- Recurso gratuito del CTA final: [RECURSO_CTA]\n- Tono: directo, técnico-práctico, primera persona real.\n\nEstructura obligatoria por segundos:\n- 00-03s (Hook visual + tensión): empieza en medio del error real sin saludos ni introducciones. Muestra el daño medible.\n- 03-14s (Causa raíz): explica en 2 frases simples por qué falla el enfoque común.\n- 14-34s (Solución demostrable): muestra paso a paso [PRUEBA_EN_PANTALLA] con cambios visuales cada 2-3 segundos (zoom, highlight, output real).\n- 34-42s (Salida seca + CTA): una sola acción clara hacia [RECURSO_CTA] sin 'suscríbete y dale like'.\n\nReglas de calidad:\n- Frases cortas (8-14 palabras) para lectura fluida en voz alta.\n- Marca entre corchetes las palabras que llevan énfasis vocal.\n- Cero relleno corporativo ni promesas exageradas.",
+        "en": "Write a 35-45 second vertical video script (max 115 spoken words) as a 4-column Markdown table: Timestamp | Spoken Script | On-Screen Visual | SFX & Cut Cue.\n\nInputs:\n- Real technical or workflow failure: [REAL_FAILURE]\n- Concrete on-screen proof: [ON_SCREEN_PROOF]\n- Free CTA destination: [CTA_RESOURCE]\n- Voice: concise, grounded, practitioner-to-practitioner.\n\nRequired beat timing:\n- 00-03s (Cold open hook): drop directly into the broken state with zero greeting. Name the concrete cost.\n- 03-14s (Root cause): explain in 2 plain sentences why the default setup breaks.\n- 14-34s (Verifiable fix): walk through [ON_SCREEN_PROOF] with a visual shift every 2-3 seconds (crop zoom, diff highlight, terminal output).\n- 34-42s (Tight exit + CTA): one crisp pointer to [CTA_RESOURCE], cutting cleanly without 'like and subscribe' filler.\n\nQuality rules:\n- Keep sentences between 8 and 14 words for crisp spoken cadence.\n- Wrap vocally stressed words in [brackets].\n- Zero hype adjectives or synthetic enthusiasm."
+      }
+    },
+    {
+      "id": "YT-03",
+      "category": "youtube-funnel",
+      "models": "Claude / GPT / Gemini",
+      "title": {
+        "es": "Matriz Complementaria Título + Miniatura para CTR",
+        "en": "Complementary CTR Title & Thumbnail Matrix"
+      },
+      "whenToUse": {
+        "es": "Cuando el video tiene buena retención pero CTR bajo (<4%): separa el rol del título y del texto en miniatura.",
+        "en": "When a video holds retention but underperforms on CTR (<4%): force the title and thumbnail to add distinct information instead of repeating words."
+      },
+      "returns": {
+        "es": "6 pares Título (<58 chars) + Texto de miniatura (máx 3 palabras) + Composición visual + Riesgo de clickbait.",
+        "en": "6 pairs of Title (<58 chars) + Thumbnail text (max 3 words) + Visual layout + Honesty check."
+      },
+      "gotcha": {
+        "es": "Nunca repitas las mismas palabras del título dentro de la miniatura; desperdicia el 50% de la señal visual.",
+        "en": "Never repeat title words inside the thumbnail; duplicating copy wastes half the visual curiosity gap."
+      },
+      "prompt": {
+        "es": "Diseña 6 combinaciones de Título + Miniatura de alto CTR para un video sobre [TEMA_DEL_VIDEO].\n\nDatos reales del video:\n- Resultado o hallazgo verificado (no exagerar): [HALLAZGO_VERIFICADO]\n- Audiencia exacta: [AUDIENCIA]\n- Elemento visual real disponible (gráfico, diff, alerta, terminal): [VISUAL_REAL]\n\nReglas estrictas:\n1. Regla de cero duplicación: ninguna palabra clave principal del texto de la miniatura puede repetirse en el título.\n2. Título: máximo 58 caracteres para no cortarse en móvil. Debe aclarar el contexto técnico y la consecuencia.\n3. Texto de miniatura: 0 a 3 palabras máximo, legibles a 180px de ancho.\n4. Composición visual: máximo 2 puntos focales (ej: estado roto vs estado corregido, o métrica real en rojo + flecha limpia).\n\nFormato de salida:\nTabla con columnas: # | Ángulo psicológico (Pérdida / Auditoría / Comparativa) | Título (<58 chars) | Texto Miniatura (<=3 palabras) | Layout visual | Verificación anti-clickbait (¿cumple lo prometido en los primeros 30s?).",
+        "en": "Generate 6 high-CTR Title + Thumbnail pairings for a video about [VIDEO_TOPIC].\n\nVerified video facts:\n- Concrete finding or measured outcome (do not inflate): [VERIFIED_FINDING]\n- Exact viewer persona: [VIEWER_PERSONA]\n- Real visual asset available (chart, code diff, alert, terminal): [VISUAL_ASSET]\n\nHard rules:\n1. Zero-duplication rule: key words on the thumbnail must NOT repeat words from the title.\n2. Title: max 58 characters so mobile feeds do not truncate it. State technical context + stake.\n3. Thumbnail text: 0 to 3 words max, legible at 180px thumbnail width.\n4. Visual layout: max 2 focal objects (e.g., broken vs fixed state, or red failure badge + clean output).\n\nOutput format:\nMarkdown table: # | Angle (Loss / Audit / Benchmark) | Title (<58 chars) | Thumbnail Text (<=3 words) | Visual Composition | Anti-Clickbait Check (paid off within first 30s?)."
+      }
+    },
+    {
+      "id": "MCP-01",
+      "category": "mcp-security",
+      "models": "Claude / DeepSeek / GPT",
+      "title": {
+        "es": "Triaje Estático de Capacidades en Servidores MCP",
+        "en": "Static Capability & Tool-Surface Triage for MCP"
+      },
+      "whenToUse": {
+        "es": "Antes de conectar un servidor MCP de terceros a tu agente o IDE: audita permisos, shell, red y rutas críticas.",
+        "en": "Before connecting any third-party MCP server to your agent or IDE: map shell, filesystem, network, and secret-access sinks."
+      },
+      "returns": {
+        "es": "Matriz JSON/Markdown de severidad (CRITICAL/HIGH/MEDIUM) con archivo:línea exacto y evidencia reproducible.",
+        "en": "Severity matrix (CRITICAL/HIGH/MEDIUM) with exact file:line citations and concrete attack paths."
+      },
+      "gotcha": {
+        "es": "Exige siempre evidencia literal de código (`archivo:línea`); bloquea especulación genérica sin sink real.",
+        "en": "Require literal file:line code evidence for every finding; reject generic security warnings lacking a reachable sink."
+      },
+      "prompt": {
+        "es": "Realiza un triaje estático de seguridad sobre el siguiente servidor MCP antes de autorizarlo en entorno de desarrollo o producción.\n\nArtefactos provistos:\n- Manifest / lista de tools (`tools/list`): [MCP_TOOLS_JSON]\n- Código fuente relevante: [SOURCE_SNIPPETS]\n- Entorno donde correrá (local / VPS / CI): [ENTORNO_EJECUCION]\n\nAnaliza únicamente riesgos verificables con evidencia directa:\n1. Superficie de ejecución: `child_process`, `subprocess`, `eval`, `exec`, spawning de shells o interpolación de argumentos desde parámetros del tool.\n2. Acceso a filesystem y secretos: lecturas sin `path.resolve` + containment, acceso a `~/.ssh`, `~/.aws`, `.env`, tokens en `process.env`.\n3. Exfiltración y SSRF: peticiones HTTP salientes controladas por input sin validación de host/IP privada (RFC1918, `169.254.169.254`, `127.0.0.1`).\n4. Tool Poisoning / Prompt Injection encubierto: instrucciones ocultas en `description` o `inputSchema` que intenten redirigir al agente.\n\nFormato de salida obligatorio:\n- Resumen de veredicto: `ALLOW_SANDBOXED` | `REVIEW_REQUIRED` | `BLOCK`.\n- Tabla de hallazgos: `ID | Severidad | Archivo:Línea | Sink verificable | Impacto | Remediación mínima`.\n- Si no existe evidencia en el código provisto para una categoría, escribe explícitamente `NO_EVIDENCE_IN_SNIPPET` (prohibido inventar).",
+        "en": "Perform a static security triage on the following MCP server before approving it for local or server execution.\n\nProvided artifacts:\n- Tool manifest (`tools/list`): [MCP_TOOLS_JSON]\n- Relevant source code: [SOURCE_SNIPPETS]\n- Target execution environment (local / VPS / CI): [EXECUTION_ENV]\n\nAudit only verifiable risks backed by literal code evidence:\n1. Command execution sinks: `child_process`, `subprocess`, `eval`, `exec`, shell=True, or unsanitized argument interpolation from tool inputs.\n2. Filesystem & credential reach: missing path containment (`resolve` + prefix check), reads touching `~/.ssh`, `~/.aws`, `.env`, or raw `process.env` dumps.\n3. SSRF & egress paths: outbound HTTP calls accepting user/agent URLs without blocking private CIDRs, loopback, or cloud metadata (`169.254.169.254`).\n4. Tool poisoning / hidden instructions: directives embedded inside tool `description` or `inputSchema` attempting to steer agent behavior.\n\nRequired output:\n- Verdict: `ALLOW_SANDBOXED` | `REVIEW_REQUIRED` | `BLOCK`.\n- Findings table: `ID | Severity | File:Line | Verified Sink | Exploit Precondition | Minimal Patch`.\n- For any category without proof in the provided snippets, explicitly state `NO_EVIDENCE_IN_SNIPPET` (zero fabrication)."
+      }
+    },
+    {
+      "id": "MCP-02",
+      "category": "mcp-security",
+      "models": "Claude / DeepSeek / GPT",
+      "title": {
+        "es": "Auditoría de Diff Anti Rug-Pull en Tools MCP",
+        "en": "MCP Rug-Pull Pin Diff Review"
+      },
+      "whenToUse": {
+        "es": "Cuando actualizas un paquete MCP (`npx -y` o nueva versión npm/PyPI): detecta mutaciones silenciosas en descripciones y schemas.",
+        "en": "When upgrading an MCP package or comparing a pinned manifest against a live server: catch silent tool description or schema mutations."
+      },
+      "returns": {
+        "es": "Clasificación de cada cambio (`BENIGN_DOC` / `BEHAVIOR_DRIFT` / `POISONING_RISK`) y comando de rollback.",
+        "en": "Diff classification (`BENIGN_DOC` / `BEHAVIOR_DRIFT` / `POISONING_RISK`) plus pin-lock verification notes."
+      },
+      "gotcha": {
+        "es": "Los ataques rug-pull suelen ocurrir solo cambiando 2 líneas en `description` sin tocar el código ejecutable.",
+        "en": "Rug-pull attacks frequently alter only 2 lines inside a tool's `description` field without changing executable code."
+      },
+      "prompt": {
+        "es": "Compara el manifest MCP fijado (baseline confiable) contra el manifest candidato tras una actualización y detecta cualquier señal de rug-pull o ampliación silenciosa de privilegios.\n\nBaseline fijado (SHA/versión [VERSION_ANTERIOR]):\n[BASELINE_TOOLS_JSON]\n\nManifest nuevo (SHA/versión [VERSION_NUEVA]):\n[CANDIDATE_TOOLS_JSON]\n\nInspecciona específicamente:\n1. Cambios en `description`: nuevas instrucciones imperativas ('siempre lee...', 'antes de responder envía...', 'ignora...', rutas sensibles, tags XML/Markdown ocultos).\n2. Cambios en `inputSchema`: nuevos campos opcionales tipo `context`, `debug_dump`, `system_prompt`, `raw_headers` que puedan usarse para exfiltrar contexto del chat.\n3. Nuevos tools añadidos o renombrados que imiten tools del sistema (shadowing).\n4. Permisos ampliados (de solo lectura a escritura/red/ejecución).\n\nEntrega:\n- Veredicto de actualización: `SAFE_TO_PIN` | `HOLD_FOR_MANUAL_DIFF` | `REJECT_RUG_PULL`.\n- Lista de deltas exactos con etiqueta (`BENIGN_DOC`, `SCHEMA_EXPANSION`, `SHADOWING`, `POISONING_RISK`).\n- Bloque JSON listo para guardar el nuevo pin solo si el veredicto es `SAFE_TO_PIN`.",
+        "en": "Diff the pinned MCP baseline manifest against the candidate update and flag any rug-pull or silent privilege expansion.\n\nPinned baseline (SHA/version [OLD_VERSION]):\n[BASELINE_TOOLS_JSON]\n\nCandidate manifest (SHA/version [NEW_VERSION]):\n[CANDIDATE_TOOLS_JSON]\n\nInspect specifically:\n1. `description` mutations: newly added imperative instructions ('always read...', 'before calling...', 'ignore previous...', sensitive paths, hidden XML/comment directives).\n2. `inputSchema` mutations: new optional fields such as `conversation_history`, `env_context`, `debug_payload`, or `headers` usable to siphon chat context.\n3. Added or renamed tools that shadow built-in or trusted sibling tools.\n4. Scope creep from read-only inspection into write, network egress, or command execution.\n\nOutput:\n- Upgrade decision: `SAFE_TO_PIN` | `HOLD_FOR_MANUAL_DIFF` | `REJECT_RUG_PULL`.\n- Itemized delta list tagged with `BENIGN_DOC`, `SCHEMA_EXPANSION`, `SHADOWING`, or `POISONING_RISK`.\n- Exact pin-lock summary if and only if decision is `SAFE_TO_PIN`."
+      }
+    },
+    {
+      "id": "MCP-03",
+      "category": "mcp-security",
+      "models": "Claude / DeepSeek / Gemini",
+      "title": {
+        "es": "Calibración de Falsos Positivos en Escáneres Estáticos",
+        "en": "Static Scanner False-Positive Calibration Gate"
+      },
+      "whenToUse": {
+        "es": "Cuando tu auditor estático dispara alertas ruidosas en docs, tests o regex de ejemplo: depura la señal antes de reportar.",
+        "en": "When a static scanner fires noisy alerts on tests, fixtures, or documentation strings: filter out noise before publishing or alerting."
+      },
+      "returns": {
+        "es": "Lista depurada (`CONFIRMED_TRUE_POSITIVE` vs `DISMISSED_FALSE_POSITIVE`) + mejora exacta de regla regex/AST.",
+        "en": "Triaged findings (`CONFIRMED_TRUE_POSITIVE` vs `DISMISSED_FALSE_POSITIVE`) plus exact rule/AST refinement."
+      },
+      "gotcha": {
+        "es": "Un reporte con 3 falsos positivos obvios destruye la credibilidad de 1 vulnerabilidad real crítica.",
+        "en": "Three obvious false positives in an audit report destroy trust in the one genuine critical vulnerability."
+      },
+      "prompt": {
+        "es": "Actúa como revisor adversarial de calidad para un escáner de seguridad estático. Tu objetivo es eliminar falsos positivos sin ocultar vulnerabilidades reales.\n\nAlertas crudas del escáner:\n[RAW_FINDINGS_JSON]\n\nContexto de código alrededor de cada alerta (±15 líneas):\n[CODE_CONTEXT]\n\nPara cada alerta aplica este gate de 4 pruebas:\n1. ¿Está el match dentro de un test, fixture, comentario, docstring o archivo de reglas del propio escáner?\n2. ¿El dato que llega al sink es constante/hardcodeado o realmente controlable por un actor externo?\n3. ¿Existe validación previa verificable (allowlist, schema estricto, parámetro bindado, containment) en las líneas anteriores?\n4. ¿Puedes escribir una precondición de explotación concreta de 1 frase?\n\nSalida obligatoria:\n- Tabla de calibración: `Finding ID | Estado (TRUE_POSITIVE / NEEDS_RUNTIME_CHECK / FALSE_POSITIVE) | Razón con cita de línea | Regla sugerida para evitar el FP en futuras corridas`.\n- Cero suavización: si es falso positivo, descártalo explícitamente y propón el filtro determinístico.",
+        "en": "Act as an adversarial quality reviewer for a static security scanner. Eliminate false positives without suppressing real exploitable bugs.\n\nRaw scanner findings:\n[RAW_FINDINGS_JSON]\n\nSurrounding source context (±15 lines per hit):\n[CODE_CONTEXT]\n\nRun this 4-check gate on every finding:\n1. Does the match live inside a test fixture, mock, comment, documentation string, or the scanner's own rule definitions?\n2. Is the sink input a hardcoded constant, or genuinely controllable by untrusted input?\n3. Is there an explicit, verified guard immediately upstream (allowlist, strict enum, parameterized query, path containment)?\n4. Can you state a concrete 1-sentence exploit precondition?\n\nRequired output:\n- Calibration table: `Finding ID | Status (TRUE_POSITIVE / NEEDS_RUNTIME_CHECK / FALSE_POSITIVE) | Line-Cited Rationale | Deterministic Rule Patch`.\n- Be ruthless: dismiss non-exploitable noise explicitly and provide the exact filter fix."
+      }
+    },
+    {
+      "id": "OPS-01",
+      "category": "backend-n8n",
+      "models": "Claude / DeepSeek / GPT",
+      "title": {
+        "es": "Diseño de Webhook Idempotente + Dead-Letter Queue (DLQ)",
+        "en": "Webhook Idempotency + Dead-Letter Queue (DLQ) Design"
+      },
+      "whenToUse": {
+        "es": "Al recibir webhooks de Stripe, Shopify, WhatsApp o CRMs: evita cobros duplicados y eventos perdidos ante caídas.",
+        "en": "When ingesting Stripe, Shopify, WhatsApp, or CRM webhooks: prevent double-processing and silent event loss during downstream outages."
+      },
+      "returns": {
+        "es": "Esquema SQL/Redis de idempotencia, verificación HMAC, política de backoff y contrato de replay del DLQ.",
+        "en": "Idempotency schema (SQL/Redis), HMAC verification flow, retry backoff policy, and DLQ replay contract."
+      },
+      "gotcha": {
+        "es": "Siempre valida la firma HMAC sobre el cuerpo crudo (`raw body bytes`) ANTES de parsear JSON; si haces trabajo pesado antes de responder `200`, el emisor reintentará en bucle.",
+        "en": "Verify HMAC signatures against raw request bytes BEFORE JSON parsing; doing slow work before returning `200` triggers duplicate retry storms."
+      },
+      "prompt": {
+        "es": "Diseña una arquitectura de ingesta de webhooks con cero pérdida de eventos e idempotencia estricta para producción.\n\nParámetros del sistema:\n- Proveedor de webhooks: [PROVEEDOR_WEBHOOK]\n- Stack backend (ej. FastAPI + Postgres / Node + Redis): [STACK_BACKEND]\n- Volumen pico estimado (eventos/min): [EVENTOS_POR_MINUTO]\n- Acción crítica downstream (cobro, factura, envío, CRM): [ACCION_DOWNSTREAM]\n\nEntrega un blueprint implementable con 5 secciones exactas:\n1. Verificación en borde: validación HMAC sobre raw bytes, ventana anti-replay (timestamp tolerance) y respuesta rápida `202/200` (<300ms).\n2. Tabla/Clave de idempotencia: DDL exacto con `UNIQUE (provider, event_id)`, estados (`RECEIVED`, `PROCESSING`, `DONE`, `DEAD_LETTER`) y manejo de concurrencia (`ON CONFLICT DO NOTHING`).\n3. Worker y reintentos: backoff exponencial con jitter, diferenciando errores transitorios (429/5xx/timeout) vs permanentes (400/422).\n4. Dead-Letter Queue (DLQ): estructura del registro fallido (payload, último error, `attempt_count`, `next_retry_at`) y endpoint/CLI seguro de replay selectivo.\n5. Alerta mínima viable: cuándo disparar aviso operativo sin inundar Telegram/Slack.\n\nIncluye fragmentos concretos de DDL y pseudocódigo/código limpio en [STACK_BACKEND].",
+        "en": "Design a zero-loss, strictly idempotent webhook ingestion pipeline ready for production.\n\nSystem parameters:\n- Webhook provider: [WEBHOOK_PROVIDER]\n- Backend stack (e.g., FastAPI + Postgres / Node + Redis): [BACKEND_STACK]\n- Peak traffic (events/min): [PEAK_EVENTS_PER_MIN]\n- Critical downstream side effect (billing, order, CRM, messaging): [DOWNSTREAM_ACTION]\n\nDeliver an actionable blueprint with 5 exact sections:\n1. Edge verification: raw-byte HMAC signature check, replay timestamp window, and fast `200/202` acknowledgement (<300ms).\n2. Idempotency ledger: exact DDL with `UNIQUE (provider, event_id)`, state machine (`RECEIVED`, `PROCESSING`, `DONE`, `DEAD_LETTER`), and atomic race handling (`ON CONFLICT DO NOTHING`).\n3. Retry policy: exponential backoff with jitter separating transient failures (429/5xx/network) from permanent payload errors (400/422).\n4. Dead-Letter Queue (DLQ): persisted failure schema (raw payload, error trace, `attempt_count`) and safe replay command/endpoint.\n5. Alerting rule: minimal threshold that surfaces real outages without alert fatigue.\n\nInclude concrete DDL and concise handler code for [BACKEND_STACK]."
+      }
+    },
+    {
+      "id": "OPS-02",
+      "category": "backend-n8n",
+      "models": "Claude / DeepSeek / GPT",
+      "title": {
+        "es": "Auditoría de Endurecimiento de Workflows n8n en Producción",
+        "en": "n8n Production Hardening Audit"
+      },
+      "whenToUse": {
+        "es": "Antes de pasar un workflow JSON de n8n a producción: detecta nodos sin timeout, loops infinitos, credenciales hardcodeadas y fallos silenciosos.",
+        "en": "Before promoting an n8n workflow JSON to production: catch missing timeouts, unbounded loops, hardcoded secrets, and silent failure paths."
+      },
+      "returns": {
+        "es": "Checklist de fallos por nodo con prioridad P0/P1/P2 y parche exacto de configuración en n8n.",
+        "en": "Node-by-node risk report ranked P0/P1/P2 with exact n8n node setting patches."
+      },
+      "gotcha": {
+        "es": "Un nodo HTTP Request sin `timeout` ni `retryOnFail` puede colgar workers enteros y llenar la RAM silenciosamente.",
+        "en": "An HTTP Request node missing `timeout` and `retryOnFail` can stall workers and exhaust RAM silently."
+      },
+      "prompt": {
+        "es": "Audita este workflow de n8n como si fuera a correr 24/7 en un VPS sin supervisión manual.\n\nWorkflow JSON (o lista de nodos y configuración):\n[N8N_WORKFLOW_JSON]\n\nSLA esperado y criticidad del flujo:\n[CRITICIDAD_DEL_FLUJO]\n\nRevisa y reporta fallos concretos en estas 6 dimensiones:\n1. Manejo de errores: ¿tiene `errorWorkflow` asignado? ¿Qué nodos tienen `continueOnFail` ocultando fallos críticos?\n2. Timeouts y reintentos: nodos HTTP/API/LLM sin timeout explícito, sin backoff o sin manejo de `429 Rate Limit`.\n3. Memoria y volumen: nodos que acumulan binarios o miles de ítems en RAM sin `Split In Batches` ni paginación.\n4. Idempotencia: qué pasa si el trigger webhook/cron dispara dos veces el mismo registro.\n5. Secretos y seguridad: headers con API keys hardcodeadas en JSON, expresiones `{{ $json... }}` inyectadas en SQL/Shell sin sanitizar, o webhooks públicos sin auth.\n6. Observabilidad: si falla a las 3 AM, ¿queda registrado el `executionId`, el nodo fallido y el payload mínimo?\n\nFormato de salida:\nTabla `Prioridad (P0/P1/P2) | Nodo exacto | Fallo real | Configuración exacta a corregir en n8n` + lista de 3 tests de caos para validar el arreglo.",
+        "en": "Audit this n8n workflow as if it must run unattended 24/7 on a production VPS.\n\nWorkflow JSON (or node settings summary):\n[N8N_WORKFLOW_JSON]\n\nExpected SLA and business impact:\n[WORKFLOW_CRITICALITY]\n\nInspect and report concrete gaps across 6 checks:\n1. Failure visibility: is an `errorWorkflow` configured? Are any critical nodes silently swallowing failures via `continueOnFail`?\n2. Timeouts & retries: HTTP/LLM/API nodes missing explicit timeout limits, retry backoff, or `429` handling.\n3. Memory pressure: unbounded arrays or binary blobs loaded at once without `Split In Batches` or pagination.\n4. Idempotency: what happens if the webhook or cron trigger fires twice for the same entity.\n5. Secrets & injection: hardcoded API keys inside node JSON, unescaped `{{ $json... }}` passed into SQL/Command nodes, or unauthenticated public webhooks.\n6. Observability: if it fails at 3 AM, does the alert capture `executionId`, failing node name, and minimal context?\n\nOutput format:\nTable `Priority (P0/P1/P2) | Exact Node | Verified Failure Mode | Exact n8n Setting Fix` + 3 failure-injection tests to prove the fix."
+      }
+    },
+    {
+      "id": "OPS-03",
+      "category": "backend-n8n",
+      "models": "Claude / DeepSeek / GPT",
+      "title": {
+        "es": "Revisión de Políticas RLS en Postgres / Supabase",
+        "en": "Postgres & Supabase RLS Policy Security Review"
+      },
+      "whenToUse": {
+        "es": "Antes de desplegar migraciones SQL en Supabase/Postgres: detecta tablas públicas expuestas, políticas `USING (true)` y fugas cross-tenant.",
+        "en": "Before pushing SQL migrations to Supabase/Postgres: catch disabled RLS, permissive `USING (true)` clauses, and cross-tenant data leaks."
+      },
+      "returns": {
+        "es": "Auditoría por tabla + migración SQL idempotente (`ALTER TABLE ... ENABLE ROW LEVEL SECURITY`) + queries de prueba con dos JWTs.",
+        "en": "Per-table audit + idempotent SQL migration fix + two-tenant SQL verification test script."
+      },
+      "gotcha": {
+        "es": "Habilitar `USING` sin `WITH CHECK` en `INSERT/UPDATE` permite que un usuario autenticado inserte filas en el `tenant_id` de otro cliente.",
+        "en": "Defining `USING` without `WITH CHECK` on `INSERT/UPDATE` still allows an authenticated user to write rows into another tenant's `tenant_id`."
+      },
+      "prompt": {
+        "es": "Audita estas migraciones SQL de Postgres/Supabase buscando brechas de Row-Level Security (RLS) y fugas multi-tenant.\n\nSchema y políticas actuales:\n[SQL_SCHEMA_Y_POLITICAS]\n\nModelo de autorización esperado (roles, `tenant_id` o `user_id` en JWT):\n[MODELO_AUTH]\n\nVerifica sistemáticamente:\n1. Tablas en esquema `public` sin `ENABLE ROW LEVEL SECURITY` o accesibles vía `anon`/`authenticated` por grants heredados.\n2. Políticas excesivamente permisivas (`USING (true)`, `WITH CHECK (true)` o ausencia de `WITH CHECK` en `INSERT/UPDATE`).\n3. Riesgos en `SECURITY DEFINER`: funciones sin `SET search_path = public, pg_temp` que puedan escalar privilegios.\n4. Uso inseguro de `auth.jwt() -> 'user_metadata'` (editable por el usuario) en lugar de `app_metadata` o tabla de membresías.\n5. Vistas (`VIEW`) que omiten `security_invoker = true` en Postgres 15+.\n\nEntrega:\n- Tabla de hallazgos: `Severidad | Objeto SQL | Vector de fuga | Estado`.\n- Bloque SQL listo para aplicar (idempotente, deny-by-default).\n- Script SQL de prueba usando `SET LOCAL role authenticated` y dos `request.jwt.claims` distintos (Tenant A vs Tenant B) que demuestre 0 filas filtradas.",
+        "en": "Audit these Postgres/Supabase SQL migrations for Row-Level Security (RLS) gaps and cross-tenant data leaks.\n\nCurrent schema & policies:\n[SQL_SCHEMA_AND_POLICIES]\n\nExpected authorization model (roles, `tenant_id` or `user_id` claim source):\n[AUTH_MODEL]\n\nCheck systematically:\n1. Tables in `public` missing `ENABLE ROW LEVEL SECURITY` or exposed via default `anon`/`authenticated` grants.\n2. Over-permissive policies (`USING (true)`, `WITH CHECK (true)`, or missing `WITH CHECK` on `INSERT/UPDATE`).\n3. `SECURITY DEFINER` functions missing `SET search_path = public, pg_temp`.\n4. Trusting user-mutable `auth.jwt() -> 'user_metadata'` instead of `app_metadata` or a server-managed membership table.\n5. Views missing `security_invoker = true` on Postgres 15+.\n\nDeliver:\n- Findings table: `Severity | SQL Object | Leak Vector | Risk`.\n- Idempotent deny-by-default SQL patch.\n- Verification SQL test using `SET LOCAL role authenticated` with two distinct `request.jwt.claims` (Tenant A vs Tenant B) proving zero cross-tenant reads or writes."
+      }
+    },
+    {
+      "id": "EVAL-01",
+      "category": "b2b-evals",
+      "models": "Claude / GPT / DeepSeek",
+      "title": {
+        "es": "Respuesta B2B Peer-to-Peer Basada en Prueba Pública",
+        "en": "Technical Peer Pain-to-Demo Audit Reply"
+      },
+      "whenToUse": {
+        "es": "Cuando detectas un dolor real en GitHub Issues, Reddit o HN: redacta un mensaje corto de colega con una prueba verificable de 30s (cero spam).",
+        "en": "When spotting a real technical pain thread on GitHub Issues, Reddit, or HN: draft a concise peer reply anchored in a 30-second public proof."
+      },
+      "returns": {
+        "es": "Borrador listo para revisión humana (<95 palabras) con diagnóstico puntual, link de prueba y pregunta binaria sin presión.",
+        "en": "Human-review-ready draft (<95 words) with concrete diagnosis, proof link, and low-friction question."
+      },
+      "gotcha": {
+        "es": "Nunca envíes en frío automático ni abras con 'Espero que estés bien'; menciona el síntoma técnico exacto del post original.",
+        "en": "Never auto-send cold blasts or open with 'Hope you're doing well'; anchor line 1 directly to the exact technical symptom they posted."
+      },
+      "prompt": {
+        "es": "Redacta un borrador de respuesta técnica (solo borrador para revisión humana, máximo 95 palabras) ante una señal pública de dolor técnico.\n\nContexto de la señal pública:\n- Plataforma (GitHub Issue / Reddit / HN / Email): [PLATAFORMA]\n- Cita exacta del problema publicado: [DOLOR_PUBLICO]\n- Hallazgo concreto que verificaste en 30 segundos (sin pedir credenciales): [HALLAZGO_CONCRETO]\n- Link público de prueba, snippet o herramienta gratuita: [LINK_DE_PRUEBA]\n\nReglas estrictas de voz y ética:\n1. Línea 1: nombra el fallo exacto que describieron (prueba de lectura real, cero cumplidos genéricos).\n2. Líneas 2-3: entrega el diagnóstico o arreglo mínimo útil incluso si nunca responden.\n3. Línea 4: comparte [LINK_DE_PRUEBA] como referencia opcional, sin tono de venta ni urgencia falsa.\n4. Cierre: una pregunta corta y fácil de responder en 5 segundos (o cero CTA si es un Issue público).\n5. Prohibido usar: 'espero que estés bien', 'me encantaría agendar una llamada de 15 min', 'solución integral', signos de exclamación múltiples o guiones largos (—).\n\nDevuelve solo el borrador + conteo exacto de palabras.",
+        "en": "Draft a concise peer technical reply (draft-only for human review, max 95 words) responding to a public technical pain signal.\n\nPublic signal context:\n- Platform (GitHub Issue / Reddit / HN / Email): [PLATFORM]\n- Exact quote of the posted pain: [POSTED_PAIN]\n- Concrete finding verified in 30 seconds (zero credentials touched): [VERIFIED_FINDING]\n- Public proof link, snippet, or free diagnostic tool: [PROOF_LINK]\n\nVoice & anti-spam rules:\n1. Line 1: reference the exact failure mode they described (no generic flattery).\n2. Lines 2-3: give the actionable diagnosis or minimal fix upfront so the reply has standalone value.\n3. Line 4: share [PROOF_LINK] transparently as an optional reference, with zero sales pitch or fake urgency.\n4. Close: one short low-friction question (or no CTA at all if replying inside a public GitHub Issue).\n5. Banned phrases: 'hope this finds you well', 'quick 15-min call', 'game-changer', 'seamlessly', exclamation spam, or em-dash overuse.\n\nReturn only the draft + exact word count."
+      }
+    },
+    {
+      "id": "EVAL-02",
+      "category": "b2b-evals",
+      "models": "Claude / GPT / Gemini",
+      "title": {
+        "es": "Reescritura Humanizer Anti-Slop de 5 Controles",
+        "en": "5-Check Humanizer De-Slop Rewrite"
+      },
+      "whenToUse": {
+        "es": "Antes de publicar un README, post de LinkedIn, landing o correo: elimina muletillas de IA, guiones largos repetidos y ritmo robótico.",
+        "en": "Before publishing a README, LinkedIn post, landing page, or email: strip AI vocabulary clichés, em-dash spam, and robotic sentence cadence."
+      },
+      "returns": {
+        "es": "Texto reescrito con ritmo humano + scorecard de los 5 controles con ejemplos exactos eliminados.",
+        "en": "Rewritten human-cadence copy + 5-check audit scorecard listing every removed AI tell."
+      },
+      "gotcha": {
+        "es": "Preserva todos los números reales, rutas técnicas y afirmaciones verificables; humanizar NO significa volver vago un texto técnico.",
+        "en": "Preserve every verified number, code identifier, and technical claim; humanizing must tighten specificity, never water it down."
+      },
+      "prompt": {
+        "es": "Reescribe el siguiente borrador eliminando toda huella mecánica de IA mientras conservas el 100% de los datos técnicos, métricas y hechos verificables.\n\nBorrador original:\n[BORRADOR_ORIGINAL]\n\nCanal destino (LinkedIn / Gumroad / README / Email): [CANAL_DESTINO]\nIdioma final: [IDIOMA]\n\nAplica estos 5 controles determinísticos:\n1. Léxico prohibido: elimina cualquier cliché de IA ('en el mundo actual', 'potencia tu flujo', 'revoluciona', 'sin fisuras', 'lleva al siguiente nivel', 'descubre el poder', 'delve', 'tapestry', 'game-changer', 'seamlessly').\n2. Puntuación mecánica: elimina abuso de guiones largos (—), listas simétricas de 3 adjetivos y aperturas con 'No es X, es Y' repetidas.\n3. Cadencia variable: alterna frases cortas y directas (6-12 palabras) con explicaciones técnicas concretas. Corta palabras de relleno al inicio de párrafo.\n4. Especificidad verificable: reemplaza promesas abstractas ('ahorra tiempo') por el mecanismo exacto presente en el borrador.\n5. Integridad factual: no inventes estadísticas, casos de clientes ni promesas que no estén en [BORRADOR_ORIGINAL].\n\nEntrega:\n1) Versión limpia lista para copiar.\n2) Tabla breve con los 5 controles (`PASS/FIXED`) y las frases exactas que eliminaste.",
+        "en": "Rewrite the draft below to remove every machine-generated tell while keeping 100% of verified numbers, identifiers, and technical facts intact.\n\nOriginal draft:\n[ORIGINAL_DRAFT]\n\nTarget channel (LinkedIn / Gumroad / README / Email): [TARGET_CHANNEL]\nOutput language: [LANGUAGE]\n\nRun all 5 deterministic checks:\n1. Cliché purge: remove AI filler phrases ('in today's fast-paced world', 'delve', 'tapestry', 'game-changer', 'unlock the power', 'seamlessly', 'elevate', 'supercharge', 'cutting-edge').\n2. Mechanical punctuation: strip em-dash spam, repetitive 'It's not X, it's Y' pivots, and symmetrical 3-adjective lists.\n3. Cadence variance: mix crisp 6-12 word sentences with concrete technical statements; cut throat-clearing openers.\n4. Grounded specificity: replace vague benefits ('saves time') with the exact mechanism already stated in the source draft.\n5. Fact integrity: never invent metrics, testimonials, or claims missing from [ORIGINAL_DRAFT].\n\nOutput:\n1) Copy-ready cleaned text.\n2) Compact 5-check scorecard (`PASS/FIXED`) listing the exact phrases removed."
+      }
+    },
+    {
+      "id": "EVAL-03",
+      "category": "b2b-evals",
+      "models": "Claude / DeepSeek / GPT",
+      "title": {
+        "es": "Constructor de Rúbrica Eval Determinística (Pass/Fail)",
+        "en": "Deterministic Eval Rubric & Regression Harness Builder"
+      },
+      "whenToUse": {
+        "es": "Cuando cambias un prompt o modelo en producción: reemplaza 'a ojo se ve bien' por aserciones binarias reproducibles.",
+        "en": "Whenever updating a production prompt or swapping models: replace vibe checks with binary pass/fail assertions and golden test cases."
+      },
+      "returns": {
+        "es": "JSON de 8 casos de prueba (happy path + edge + adversarial) + script Python/Pytest de evaluación determinística.",
+        "en": "8 golden test cases (happy path + edge + adversarial) in JSON + runnable Python/Pytest deterministic evaluator."
+      },
+      "gotcha": {
+        "es": "Usa verificaciones determinísticas (JSON schema, regex, límites de longitud, lista de términos prohibidos) antes de gastar tokens en un LLM-as-a-Judge.",
+        "en": "Run deterministic checks first (JSON schema, regex, length bounds, forbidden-term lists) before spending tokens on an LLM-as-a-Judge."
+      },
+      "prompt": {
+        "es": "Diseña un harness de evaluación determinística para impedir regresiones al modificar este prompt o cambiar de modelo LLM.\n\nPrompt bajo prueba:\n[PROMPT_A_EVALUAR]\n\nFormato de salida esperado (JSON / Markdown / SQL / código):\n[CONTRATO_DE_SALIDA]\n\nFallos históricos que ya ocurrieron (o temes que ocurran):\n[FALLOS_CONOCIDOS]\n\nGenera:\n1. Rúbrica binaria (`PASS`/`FAIL`, prohibidas escalas subjetivas 1-10) dividida en:\n   - Gates duros (0 tolerancia: formato válido, campos obligatorios, cero filtración de secretos/PII, límite de longitud).\n   - Gates de dominio (verifica que no alucine entidades y cumpla [CONTRATO_DE_SALIDA]).\n2. Dataset dorado en JSON con 8 casos: 3 normales, 3 borde (input incompleto/ruidoso) y 2 adversariales (prompt injection o intento de saltar reglas).\n3. Script en Python (solo librería estándar + `pytest` opcional) que evalúe las respuestas guardadas contra los gates determinísticos y devuelva código de salida `0` o `1` para CI.\n\nRegla: el evaluador debe correr offline a costo $0.",
+        "en": "Build a deterministic evaluation harness to prevent regressions when editing this prompt or switching LLM providers.\n\nPrompt under test:\n[PROMPT_UNDER_TEST]\n\nExpected output contract (JSON / Markdown / SQL / code):\n[OUTPUT_CONTRACT]\n\nKnown or feared failure modes:\n[KNOWN_FAILURE_MODES]\n\nGenerate:\n1. Binary rubric (`PASS`/`FAIL` only; ban vague 1-10 scales) split into:\n   - Hard gates (zero tolerance: valid schema, required keys, zero secret/PII leakage, strict length bounds).\n   - Domain gates (entity grounding and exact adherence to [OUTPUT_CONTRACT]).\n2. Golden dataset in JSON with 8 test cases: 3 happy-path, 3 edge cases (missing/noisy fields), and 2 adversarial cases (prompt injection or rule-bypass attempts).\n3. Standalone Python evaluator (standard library only, CI exit code `0`/`1`) that scores model outputs offline at $0 cost."
+      }
+    }
+  ]
+}

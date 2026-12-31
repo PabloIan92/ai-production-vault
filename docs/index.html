@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Production Vault — Prompts de Producción Sin Registro (ES / EN)</title>
+  <meta name="description" content="12 prompts de producción probados en servidores reales: YouTube Faceless, auditoría MCP, webhooks idempotentes + n8n, Postgres RLS y evals determinísticos. Sin registro, copia en 1 clic." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="AI Production Vault — Prompts de Producción Sin Registro" />
+  <meta property="og:description" content="Prompts técnicos reales para Claude, GPT, Gemini y DeepSeek. Cero humo, variables editables y copia en 1 clic." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%230d1117' stroke='%2339485f' stroke-width='2'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='monospace' font-size='14' font-weight='700' fill='%23f59e0b'%3EPV%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="utility-bar">
+    <div class="container utility-bar-inner">
+      <div class="utility-links">
+        <span class="utility-dot" aria-hidden="true"></span>
+        <span data-i18n="utilityLabel">Herramientas en vivo:</span>
+        <a href="https://pabloian92.github.io/mcp-trust-lens/" target="_blank" rel="noopener noreferrer">MCP Trust Lens</a>
+        <a href="https://pabloian92.github.io/webhook-dlq-shield/" target="_blank" rel="noopener noreferrer">Webhook DLQ Lab</a>
+        <a href="https://apify.com/pabloian92" target="_blank" rel="noopener noreferrer">Apify MCP Store</a>
+      </div>
+      <a class="utility-pill" href="#pro-unlock" data-i18n="utilityPro">Pro Vault + Blueprints ($19 pago único) →</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="AI Production Vault">
+        <span class="brand-mark" aria-hidden="true">PV</span>
+        <span class="brand-title">
+          <span>AI PRODUCTION VAULT</span>
+          <span class="brand-tag" data-i18n="zeroSignup">SIN REGISTRO</span>
+        </span>
+      </a>
+
+      <div class="header-actions">
+        <a class="header-cta" href="#pro-unlock" data-i18n="headerCta">Pro Bundle · $19</a>
+        <div class="lang-toggle" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn" id="btn-lang-es" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" id="btn-lang-en" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <p class="hero-kicker" data-i18n="heroKicker">BANCO TÉCNICO DE PROMPTS // CERO LOGIN · CERO HUMO</p>
+        <h1 class="hero-title" data-i18n="heroTitle">Prompts de producción que sí usamos en servidores reales.</h1>
+        <p class="hero-sub" data-i18n="heroSub">Nada de listas genéricas de marketing. 12 prompts estructurados con contratos de salida verificables para YouTube Faceless, seguridad MCP, webhooks idempotentes + n8n, Postgres RLS y evals determinísticos. Rellena las [VARIABLES] y copia en 1 clic.</p>
+
+        <div class="metrics-strip">
+          <div class="metric-cell">
+            <div class="metric-value">12</div>
+            <div class="metric-label" data-i18n="metricFree">Prompts gratis sin registro</div>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-value">4</div>
+            <div class="metric-label" data-i18n="metricSystems">Sistemas de producción</div>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-value">ES / EN</div>
+            <div class="metric-label" data-i18n="metricLang">Bilingüe nativo en 1 clic</div>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-value">$0 → $19</div>
+            <div class="metric-label" data-i18n="metricPrice">Sin suscripciones de humo</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="controls-section" aria-label="Search and filter prompts">
+      <div class="container">
+        <div class="controls-row">
+          <div class="search-wrap">
+            <input
+              type="search"
+              id="search-input"
+              class="search-input"
+              autocomplete="off"
+              spellcheck="false"
+              placeholder="Buscar por tema, herramienta o variable (ej: RLS, DLQ, MCP, Short)..."
+              aria-label="Buscar prompts"
+            />
+            <button type="button" id="search-clear" class="search-clear" aria-label="Clear search">×</button>
+            <span class="search-kbd" aria-hidden="true">/</span>
+          </div>
+          <div class="results-meta" id="results-meta">12 / 12 prompts</div>
+        </div>
+
+        <div class="filter-pills" id="filter-pills" role="group" aria-label="Category filters"></div>
+      </div>
+    </section>
+
+    <section class="vault-section">
+      <div class="container">
+        <div class="prompt-grid" id="prompt-grid"></div>
+      </div>
+    </section>
+
+    <section class="pro-section" id="pro-unlock">
+      <div class="container">
+        <p class="section-kicker" data-i18n="proKicker">ESCALERA HONESTA // SIN ESCASEZ FALSA</p>
+        <h2 class="section-title" data-i18n="proTitle">Lleva estos prompts a pipelines determinísticos y código listo</h2>
+        <p class="section-sub" data-i18n="proSub">Los 12 prompts de arriba son gratis para siempre y sin cuenta. Cuando quieras ahorrar semanas de pruebas con scripts, blueprints y auditorías automatizadas, elige el kit exacto que necesitas.</p>
+
+        <div class="pro-layout">
+          <article class="pro-card">
+            <div class="price-header">
+              <div>
+                <h3 style="margin:0 0 4px;font-size:20px;" data-i18n="proCardTitle">AI Production Vault Pro + Blueprints</h3>
+                <span style="font-size:13px;color:var(--text-secondary);" data-i18n="proCardSub">Pago único · Sin suscripción mensual</span>
+              </div>
+              <div style="text-align:right;">
+                <div class="price-tag">$19</div>
+                <span class="price-note" data-i18n="proPriceBadge">USD · PAGO ÚNICO</span>
+              </div>
+            </div>
+
+            <div class="pro-compare" data-i18n="proCompare">
+              vs. bancos genéricos de $7/mes ($84/año): pago único de $19 con 50+ prompts técnicos + plantillas JSON/SQL/Python que corren en producción.
+            </div>
+
+            <ul class="pro-list">
+              <li data-i18n="proItem1">50+ prompts técnicos bilingües (ES/EN) con variables y contratos de salida estrictos.</li>
+              <li data-i18n="proItem2">Scripts determinísticos en Python/SQL para validar salidas, RLS, webhooks y calidad anti-slop.</li>
+              <li data-i18n="proItem3">Plantillas listas de workflows n8n endurecidos (timeouts, backoff, alertas y DLQ).</li>
+              <li data-i18n="proItem4">Kit de funnel YouTube Faceless → Producto (guiones, matriz CTR y checklists de publicación).</li>
+              <li data-i18n="proItem5">Actualizaciones incluidas en el paquete sin cobros recurrentes.</li>
+            </ul>
+
+            <div class="pro-cta-row">
+              <a class="btn btn-primary" href="https://pablian.gumroad.com/l/dtczmd" target="_blank" rel="noopener noreferrer" data-i18n="proBtnPrimary">Ver Blueprints en Gumroad →</a>
+              <a class="btn" href="https://github.com/PabloIan92" target="_blank" rel="noopener noreferrer" data-i18n="proBtnSecondary">Explorar repos OSS en GitHub</a>
+            </div>
+          </article>
+
+          <aside class="stack-card">
+            <h3 style="margin:0 0 14px;font-size:17px;" data-i18n="stackTitle">Herramientas en vivo y kits disponibles hoy</h3>
+            <div class="stack-list">
+              <a class="stack-item" href="https://pablian.gumroad.com/l/dtczmd" target="_blank" rel="noopener noreferrer">
+                <div>
+                  <div class="stack-item-title" data-i18n="stack1Title">Webhook DLQ Production Blueprint / Instalación 72h</div>
+                  <p class="stack-item-desc" data-i18n="stack1Desc">Ingesta idempotente, HMAC, PostgreSQL DLQ, replay CLI y opción de despliegue llave en mano en tu VPS.</p>
+                </div>
+                <span class="stack-badge paid">$99 / $499</span>
+              </a>
+
+              <a class="stack-item" href="https://pablian.gumroad.com/l/scdaox" target="_blank" rel="noopener noreferrer">
+                <div>
+                  <div class="stack-item-title" data-i18n="stack2Title">Supabase RLS Auditor Pro</div>
+                  <p class="stack-item-desc" data-i18n="stack2Desc">Audita migraciones SQL, detecta tablas públicas sin RLS y genera parches deny-by-default en CI.</p>
+                </div>
+                <span class="stack-badge paid">GUMROAD PRO</span>
+              </a>
+
+              <a class="stack-item" href="https://pabloian92.github.io/mcp-trust-lens/" target="_blank" rel="noopener noreferrer">
+                <div>
+                  <div class="stack-item-title" data-i18n="stack3Title">MCP Trust Lens — Escáner Forense</div>
+                  <p class="stack-item-desc" data-i18n="stack3Desc">Inspecciona servidores MCP, tool poisoning y cambios rug-pull directo en el navegador, 100% client-side.</p>
+                </div>
+                <span class="stack-badge free" data-i18n="badgeFree">GRATIS</span>
+              </a>
+
+              <a class="stack-item" href="https://pabloian92.github.io/webhook-dlq-shield/" target="_blank" rel="noopener noreferrer">
+                <div>
+                  <div class="stack-item-title" data-i18n="stack4Title">Webhook DLQ Lab — Simulador Interactivo</div>
+                  <p class="stack-item-desc" data-i18n="stack4Desc">Prueba ráfagas duplicadas, caídas 503 y recuperación desde Dead-Letter Queue en vivo.</p>
+                </div>
+                <span class="stack-badge free" data-i18n="badgeFree">GRATIS</span>
+              </a>
+
+              <a class="stack-item" href="https://apify.com/pabloian92" target="_blank" rel="noopener noreferrer">
+                <div>
+                  <div class="stack-item-title" data-i18n="stack5Title">Apify Store — Auditores MCP y Automatización</div>
+                  <p class="stack-item-desc" data-i18n="stack5Desc">Ejecuta auditores de endpoints, n8n y RLS vía API/MCP con pago por evento sin servidores propios.</p>
+                </div>
+                <span class="stack-badge free">APIFY</span>
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div data-i18n="footerCredit">Construido por Pablo Ian · Sitio estático 100% client-side · Cero rastreo, cero cookies de terceros.</div>
+      <div class="footer-links">
+        <a href="https://github.com/PabloIan92" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://apify.com/pabloian92" target="_blank" rel="noopener noreferrer">Apify</a>
+        <a href="https://pablian.gumroad.com/l/dtczmd" target="_blank" rel="noopener noreferrer">Webhook DLQ</a>
+        <a href="https://pablian.gumroad.com/l/scdaox" target="_blank" rel="noopener noreferrer">RLS Auditor</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
